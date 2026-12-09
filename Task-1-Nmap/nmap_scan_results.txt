@@ -1,0 +1,84 @@
+mirjesh@mirjesh-ThinkPad-E470:~$ nmap 10.51.2.61
+Starting Nmap 7.80 ( https://nmap.org ) at 2026-12-08 22:09 IST
+Nmap scan report for mirjesh-ThinkPad-E470 (10.51.2.61)
+Host is up (0.00018s latency).
+Not shown: 992 closed ports
+PORT     STATE SERVICE
+80/tcp   open  http
+139/tcp  open  netbios-ssn
+445/tcp  open  microsoft-ds
+902/tcp  open  iss-realsecure
+1433/tcp open  ms-sql-s
+3389/tcp open  ms-wbt-server
+5432/tcp open  postgresql
+5900/tcp open  vnc
+
+Nmap done: 1 IP address (1 host up) scanned in 0.21 seconds
+
+---------------------------------------------------------------------
+
+mirjesh@mirjesh-ThinkPad-E470:~$ nmap -sV 10.51.2.61
+Starting Nmap 7.80 ( https://nmap.org ) at 2026-12-08 22:09 IST
+Nmap scan report for mirjesh-ThinkPad-E470 (10.51.2.61)
+Host is up (0.00034s latency).
+Not shown: 992 closed ports
+PORT     STATE SERVICE         VERSION
+80/tcp   open  http            nginx 1.18.0 (Ubuntu)
+139/tcp  open  netbios-ssn     Samba smbd 4.6.2
+445/tcp  open  netbios-ssn     Samba smbd 4.6.2
+902/tcp  open  ssl/vmware-auth VMware Authentication Daemon 1.10 (Uses VNC, SOAP)
+1433/tcp open  ms-sql-s        Microsoft SQL Server
+3389/tcp open  ms-wbt-server?
+5432/tcp open  postgresql      PostgreSQL DB 9.6.0 or later
+5900/tcp open  tcpwrapped
+3 services unrecognized despite returning data. If you know the service/version, please submit the following fingerprints at https://nmap.org/cgi-bin/submit.cgi?new-service :
+==============NEXT SERVICE FINGERPRINT (SUBMIT INDIVIDUALLY)==============
+SF-Port1433-TCP:V=7.80%I=7%D=12/8%Time=6B1832DD%P=x86_64-pc-linux-gnu%r(ms
+SF:-sql-s,25,"\x04\x01\0%\0\0\x01\0\0\0\x15\0\x06\x01\0\x1b\0\x01\x02\0\x1
+SF:c\0\x01\x03\0\x1d\0\0\xff\x10\0\x10\x8c\0\0\0\0");
+==============NEXT SERVICE FINGERPRINT (SUBMIT INDIVIDUALLY)==============
+SF-Port3389-TCP:V=7.80%I=7%D=12/8%Time=6B1832DC%P=x86_64-pc-linux-gnu%r(Te
+SF:rminalServerCookie,13,"\x03\0\0\x13\x0e\xd0\0\0\0\0\0\x02\x03\x08\0\x02
+SF:\0\0\0")%r(TerminalServer,13,"\x03\0\0\x13\x0e\xd0\0\0\0\0\0\x03\0\x08\
+SF:0\x05\0\0\0");
+==============NEXT SERVICE FINGERPRINT (SUBMIT INDIVIDUALLY)==============
+SF-Port5432-TCP:V=7.80%I=7%D=12/8%Time=6B1832D8%P=x86_64-pc-linux-gnu%r(SM
+SF:BProgNeg,8C,"E\0\0\0\x8bSFATAL\0VFATAL\0C0A000\0Munsupported\x20fronten
+SF:d\x20protocol\x2065363\.19778:\x20server\x20supports\x203\.0\x20to\x203
+SF:\.0\0Fpostmaster\.c\0L2169\0RProcessStartupPacket\0\0");
+Service Info: OSs: Linux, Windows; CPE: cpe:/o:linux:linux_kernel, cpe:/o:microsoft:windows
+
+Service detection performed. Please report any incorrect results at https://nmap.org/submit/ .
+Nmap done: 1 IP address (1 host up) scanned in 92.92 seconds
+
+----------------------------------------------------------------------------------------------------------
+
+
+
+
+mirjesh@mirjesh-ThinkPad-E470:~$ sudo nmap -O 10.51.2.61
+[sudo] password for mirjesh: 
+Starting Nmap 7.80 ( https://nmap.org ) at 2026-12-08 22:19 IST
+Nmap scan report for mirjesh-ThinkPad-E470 (10.51.2.61)
+Host is up (0.000046s latency).
+Not shown: 992 closed ports
+PORT     STATE    SERVICE
+80/tcp   open     http
+139/tcp  open     netbios-ssn
+445/tcp  open     microsoft-ds
+902/tcp  open     iss-realsecure
+1433/tcp open     ms-sql-s
+3389/tcp filtered ms-wbt-server
+5432/tcp filtered postgresql
+5900/tcp open     vnc
+Device type: general purpose
+Running: Linux 2.6.X
+OS CPE: cpe:/o:linux:linux_kernel:2.6.32
+OS details: Linux 2.6.32
+Network Distance: 0 hops
+
+OS detection performed. Please report any incorrect results at https://nmap.org/submit/ .
+Nmap done: 1 IP address (1 host up) scanned in 3.03 seconds
+
+
+----------------------------------------------------------------------------------------
