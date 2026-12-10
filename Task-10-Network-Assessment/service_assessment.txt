@@ -1,0 +1,35 @@
+# Nmap 7.80 scan initiated Thu Dec 10 20:50:13 2026 as: nmap -sV -oN service_assessment.txt 127.0.0.1
+Nmap scan report for localhost (127.0.0.1)
+Host is up (0.00015s latency).
+Not shown: 988 closed ports
+PORT     STATE    SERVICE         VERSION
+80/tcp   open     http            nginx 1.18.0 (Ubuntu)
+139/tcp  open     netbios-ssn     Samba smbd 4.6.2
+445/tcp  open     netbios-ssn     Samba smbd 4.6.2
+631/tcp  open     ipp             CUPS 2.4
+902/tcp  open     ssl/vmware-auth VMware Authentication Daemon 1.10 (Uses VNC, SOAP)
+1433/tcp open     ms-sql-s        Microsoft SQL Server
+1434/tcp open     ms-sql-s        Microsoft SQL Server
+3306/tcp open     nagios-nsca     Nagios NSCA
+3389/tcp filtered ms-wbt-server
+5432/tcp open     postgresql      PostgreSQL DB 9.6.0 or later
+5900/tcp open     vnc?
+9050/tcp open     tor-socks       Tor SOCKS proxy
+3 services unrecognized despite returning data. If you know the service/version, please submit the following fingerprints at https://nmap.org/cgi-bin/submit.cgi?new-service :
+==============NEXT SERVICE FINGERPRINT (SUBMIT INDIVIDUALLY)==============
+SF-Port1433-TCP:V=7.80%I=7%D=12/10%Time=6B1AC33C%P=x86_64-pc-linux-gnu%r(m
+SF:s-sql-s,25,"\x04\x01\0%\0\0\x01\0\0\0\x15\0\x06\x01\0\x1b\0\x01\x02\0\x
+SF:1c\0\x01\x03\0\x1d\0\0\xff\x10\0\x10\x8c\0\0\0\0");
+==============NEXT SERVICE FINGERPRINT (SUBMIT INDIVIDUALLY)==============
+SF-Port1434-TCP:V=7.80%I=7%D=12/10%Time=6B1AC350%P=x86_64-pc-linux-gnu%r(m
+SF:s-sql-s,25,"\x04\x01\0%\0\0\x01\0\0\0\x15\0\x06\x01\0\x1b\0\x01\x02\0\x
+SF:1c\0\x01\x03\0\x1d\0\0\xff\x10\0\x10\x8c\0\0\0\0");
+==============NEXT SERVICE FINGERPRINT (SUBMIT INDIVIDUALLY)==============
+SF-Port5432-TCP:V=7.80%I=7%D=12/10%Time=6B1AC336%P=x86_64-pc-linux-gnu%r(S
+SF:MBProgNeg,8C,"E\0\0\0\x8bSFATAL\0VFATAL\0C0A000\0Munsupported\x20fronte
+SF:nd\x20protocol\x2065363\.19778:\x20server\x20supports\x203\.0\x20to\x20
+SF:3\.0\0Fpostmaster\.c\0L2169\0RProcessStartupPacket\0\0");
+Service Info: OSs: Linux, Windows; CPE: cpe:/o:linux:linux_kernel, cpe:/o:microsoft:windows
+
+Service detection performed. Please report any incorrect results at https://nmap.org/submit/ .
+# Nmap done at Thu Dec 10 20:51:16 2026 -- 1 IP address (1 host up) scanned in 62.43 seconds

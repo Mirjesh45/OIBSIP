@@ -1,0 +1,29 @@
+ ip addr
+1: lo: <LOOPBACK,UP,LOWER_UP> mtu 65536 qdisc noqueue state UNKNOWN group default qlen 1000
+    link/loopback 00:00:00:00:00:00 brd 00:00:00:00:00:00
+    inet 127.0.0.1/8 scope host lo
+       valid_lft forever preferred_lft forever
+    inet6 ::1/128 scope host 
+       valid_lft forever preferred_lft forever
+2: enp4s0: <NO-CARRIER,BROADCAST,MULTICAST,UP> mtu 1500 qdisc fq_codel state DOWN group default qlen 1000
+    link/ether c8:5b:76:7e:15:1a brd ff:ff:ff:ff:ff:ff
+3: wlp5s0: <BROADCAST,MULTICAST,UP,LOWER_UP> mtu 1500 qdisc noqueue state UP group default qlen 1000
+    link/ether 94:53:30:9a:33:25 brd ff:ff:ff:ff:ff:ff
+    inet 10.51.2.61/22 brd 10.51.3.255 scope global dynamic noprefixroute wlp5s0
+       valid_lft 80655sec preferred_lft 80655sec
+    inet6 fe80::9df1:137:4d9:1692/64 scope link noprefixroute 
+       valid_lft forever preferred_lft forever
+4: br-7f124d2a086b: <BROADCAST,MULTICAST,UP,LOWER_UP> mtu 1500 qdisc noqueue state UP group default 
+    link/ether 0e:d8:a7:2a:a8:1e brd ff:ff:ff:ff:ff:ff
+    inet 172.21.0.1/16 brd 172.21.255.255 scope global br-7f124d2a086b
+       valid_lft forever preferred_lft forever
+    inet6 fe80::cd8:a7ff:fe2a:a81e/64 scope link 
+       valid_lft forever preferred_lft forever
+5: docker0: <NO-CARRIER,BROADCAST,MULTICAST,UP> mtu 1500 qdisc noqueue state DOWN group default 
+    link/ether 42:ac:fc:16:36:6c brd ff:ff:ff:ff:ff:ff
+    inet 172.17.0.1/16 brd 172.17.255.255 scope global docker0
+       valid_lft forever preferred_lft forever
+6: vethd303712@if2: <BROADCAST,MULTICAST,UP,LOWER_UP> mtu 1500 qdisc noqueue master br-7f124d2a086b state UP group default 
+    link/ether 0e:89:31:96:cc:00 brd ff:ff:ff:ff:ff:ff link-netnsid 0
+    inet6 fe80::c89:31ff:fe96:cc00/64 scope link 
+       valid_lft forever preferred_lft forever

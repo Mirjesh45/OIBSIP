@@ -1,0 +1,6 @@
+ip route
+default via 10.51.0.1 dev wlp5s0 proto dhcp metric 600 
+10.51.0.0/22 dev wlp5s0 proto kernel scope link src 10.51.2.61 metric 600 
+169.254.0.0/16 dev wlp5s0 scope link metric 1000 
+172.17.0.0/16 dev docker0 proto kernel scope link src 172.17.0.1 linkdown 
+172.21.0.0/16 dev br-7f124d2a086b proto kernel scope link src 172.21.0.1 
